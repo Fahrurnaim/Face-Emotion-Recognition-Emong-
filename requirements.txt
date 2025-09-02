@@ -1,0 +1,8 @@
+# Aktifkan virtual environment
+venv311\Scripts\activate
+
+# Buat run
+python main.py
+
+# Deactivate
+deactivate
